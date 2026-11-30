@@ -1,0 +1,99 @@
+/* A4 art direction derived from the website's original palette and notebook. */
+.folio-print { --pink: #fcf0f5; --ink: #311023; --wine: #762447; --rose: #b86b8b; --line: #e4b6c8; background: #e9dce3; color: var(--ink); min-height: 100vh; }
+.folio-controls { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 12px 24px; background: #fff4f7; border-bottom: 1px solid var(--line); font: 500 13px/1.4 Figtree,sans-serif; }
+.folio-controls a { text-decoration: none; }
+.folio-controls button { background: #81224c; color: #fff4f7; padding: 10px 16px; border-radius: 5px; }
+.folio-controls span { font: 400 11px/1.2 "IBM Plex Mono",monospace; text-transform: uppercase; }
+.folio-pages { display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 24px; overflow-x: auto; }
+.folio-page { position: relative; flex: none; width: 210mm; height: 297mm; background: var(--pink); overflow: hidden; box-shadow: 0 12px 30px #31102323; isolation: isolate; padding: 13mm 14mm; }
+.folio-page h1,.folio-page h2,.folio-page h3,.folio-page p,.folio-page figure { margin: 0; }
+.folio-page img { display: block; max-width: 100%; }
+.folio-mark,.folio-foot { position: absolute; left: 14mm; right: 14mm; display: flex; justify-content: space-between; align-items: center; gap: 3mm; font: 400 8pt/1.2 "IBM Plex Mono",monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--wine); }
+.folio-mark { top: 10mm; padding-bottom: 3mm; border-bottom: .3mm solid var(--line); }
+.folio-foot { bottom: 10mm; padding-top: 3mm; border-top: .3mm solid var(--line); }
+/* The portrait and outline/filled display type echo the landing page. */
+.folio-cover { background: radial-gradient(ellipse at 88% 72%,#f0c4d8,transparent 55%),#fff4f7; }
+.folio-cover-brand { position: absolute; top: 25mm; left: 14mm; font: 900 27pt/.95 Inter,Arial,sans-serif; letter-spacing: -.07em; color: #b86b8b; }
+.folio-cover-brand span { font: 400 8pt/1 "IBM Plex Mono",monospace; letter-spacing: .12em; color: var(--wine); }
+.folio-cover-kicker { position: absolute; top: 47mm; left: 14mm; font: 400 8.5pt/1.3 "IBM Plex Mono",monospace; letter-spacing: .11em; color: var(--wine); }
+.folio-cover-name { position: absolute; top: 62mm; left: 13mm; right: 10mm; display: grid; font: 900 73pt/.82 Inter,"Arial Black",Arial,sans-serif; letter-spacing: -.08em; z-index: 1; }
+.folio-cover-name span { color: transparent; -webkit-text-stroke: .38mm #b0215a; }
+.folio-cover-name b { color: var(--ink); font-weight: 900; font-size: 71pt; letter-spacing: -.085em; }
+.folio-cover-portrait { position: absolute; width: 115mm; height: 155mm; bottom: 20mm; right: 0; z-index: 2; overflow: hidden; }
+.folio-cover-portrait img { width: 100%; height: 100%; object-fit: contain; object-position: bottom right; }
+.folio-cover-details { position: absolute; bottom: 40mm; left: 14mm; z-index: 3; width: 78mm; padding: 6mm 6mm 6mm 5mm; border-left: 1mm solid #b0215a; background: #fff4f7e8; }
+.folio-cover-details strong { display: block; font: 900 25pt/.94 Inter,Arial,sans-serif; letter-spacing: -.065em; margin-bottom: 6mm; }
+.folio-cover-details span { display: block; font: 400 8pt/1 "IBM Plex Mono",monospace; text-transform: uppercase; color: var(--wine); margin-bottom: 2mm; }
+.folio-cover-details b { display: block; font: 600 10pt/1.3 Figtree,Arial,sans-serif; }
+.folio-cell { position: absolute; z-index: 0; border-radius: 50%; background: radial-gradient(ellipse at 48% 45%,#922b54 0%,#4b0d27 25%,#aa3559 44%,#65172e 65%,#d5909e 78%,#a23756 100%); box-shadow: 1mm 2mm 4mm #711d3824; transform: rotate(-25deg) scaleY(.64); opacity: .85; }
+.folio-cell-one { width: 15mm; height: 15mm; top: 43mm; right: 23mm; }
+.folio-cell-two { width: 8mm; height: 8mm; top: 57mm; right: 14mm; transform: rotate(35deg) scaleY(.65); opacity: .55; }
+/* Editorial archive index. */
+.folio-index-title { position: absolute; top: 27mm; left: 13mm; display: grid; font: 900 59pt/.85 Inter,Arial,sans-serif; letter-spacing: -.08em; }
+.folio-index-title span { color: transparent; -webkit-text-stroke: .35mm var(--rose); }
+.folio-index-title b { font-weight: 900; }
+.folio-intro { position: absolute; top: 72mm; left: 14mm; right: 21mm; font: 400 11pt/1.4 Figtree,Arial,sans-serif; color: var(--wine); }
+.folio-index-list { position: absolute; top: 88mm; left: 14mm; right: 14mm; }
+.folio-index-row { height: 34mm; display: grid; grid-template-columns: 17mm 43mm 1fr 12mm; align-items: center; gap: 4mm; border-top: .25mm solid var(--line); }
+.folio-index-row:last-child { border-bottom: .25mm solid var(--line); }
+.folio-index-num { font: 900 25pt/1 Inter,Arial,sans-serif; color: var(--rose); letter-spacing: -.07em; }
+.folio-index-image { height: 25mm; background: #efd8e2; padding: 1mm; transform: rotate(-2deg); box-shadow: .5mm 1mm 2mm #31102320; }
+.folio-index-row:nth-child(even) .folio-index-image { transform: rotate(2deg); }
+.folio-index-image img { width: 100%; height: 100%; object-fit: cover; }
+.folio-index-text h3 { font: 900 18pt/1.04 Inter,Arial,sans-serif; letter-spacing: -.06em; }
+.folio-index-text p { font: 400 8pt/1.3 "IBM Plex Mono",monospace; color: var(--wine); margin-top: 2mm; }
+.folio-index-page { text-align: right; font: 400 10pt/1 "IBM Plex Mono",monospace; color: var(--wine); }
+/* One page per procedure: an open notebook, polaroids and an uncropped reference. */
+.folio-procedure { background: radial-gradient(ellipse at 50% 46%,#f6dbe7,transparent 57%),#fcf0f5; }
+.folio-procedure-kicker { position: absolute; left: 14mm; right: 14mm; top: 28mm; display: flex; align-items: center; justify-content: space-between; font: 400 8pt/1 "IBM Plex Mono",monospace; letter-spacing: .12em; color: var(--wine); }
+.folio-procedure-kicker b { font: 900 25pt/.8 Inter,Arial,sans-serif; color: var(--rose); letter-spacing: -.06em; }
+.folio-procedure-title { position: absolute; top: 42mm; left: 13mm; right: 12mm; font: 900 53pt/.9 Inter,"Arial Black",Arial,sans-serif; letter-spacing: -.075em; text-transform: uppercase; white-space: nowrap; color: var(--ink); }
+.folio-procedure-title.folio-procedure-long { font-size: 39pt; letter-spacing: -.06em; top: 46mm; }
+.folio-procedure-rule { position: absolute; top: 68mm; left: 14mm; right: 14mm; border-top: .25mm solid var(--line); padding-top: 3mm; display: flex; justify-content: space-between; color: var(--wine); font: 400 8pt/1 "IBM Plex Mono",monospace; letter-spacing: .12em; }
+.folio-spread { position: absolute; left: 14mm; right: 14mm; top: 85mm; height: 111mm; }
+.folio-spread-cover { position: absolute; left: 5mm; top: 3mm; width: 90mm; height: 103mm; border-radius: 2mm 0 0 2mm; background: linear-gradient(180deg,#c17a99,#923054 41%,#852449 63%,#bf7897); box-shadow: 1mm 3mm 7mm #31102330; color: #f8dbe6; }
+.folio-spread-cover span { position: absolute; top: 8mm; left: 7mm; font: 400 8pt/1 "IBM Plex Mono",monospace; letter-spacing: .15em; }
+.folio-spread-cover strong { position: absolute; bottom: 5mm; left: 7mm; font: italic 900 19pt/1 Figtree,Arial,sans-serif; }
+.folio-spread-paper { position: absolute; right: 5mm; top: 4mm; width: 87mm; height: 101mm; background: repeating-linear-gradient(180deg,transparent 0 5.8mm,#dbbcca8c 5.8mm 6mm),linear-gradient(180deg,#fff9fb,#f6e0eb); border: .2mm solid #dec4d0; box-shadow: 2mm 2mm 0 #f7e7ed,4mm 4mm 0 #efd9e3,4mm 7mm 9mm #3110232a; transform: rotate(1deg); }
+.folio-spread-spine { position: absolute; top: 3mm; left: 48%; height: 103mm; width: 6mm; background: linear-gradient(90deg,#c87b9c,#f3c7db 25%,#bd7091 42%,#f8e3eb 65%,#b65e84 85%,#e1a5bf); }
+.folio-spread-cards { position: absolute; left: 0; right: 0; top: 17mm; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 3mm; align-items: center; }
+.folio-card { position: relative; z-index: 2; padding: 2.5mm; background: #fff9fb; box-shadow: 1mm 2mm 4mm #31102338; border: .2mm solid #ecdce4; transform: rotate(-3deg); }
+.folio-card-2 { transform: rotate(1.6deg); }
+.folio-card-3 { transform: rotate(-1.4deg); }
+.folio-card-image { height: 64mm; overflow: hidden; background: #efd7e1; }
+.folio-card-image img { width: 100%; height: 100%; object-fit: cover; }
+.folio-card figcaption { display: flex; justify-content: space-between; gap: 1mm; align-items: center; min-height: 8mm; margin-top: 1mm; font: 600 8pt/1.18 Figtree,Arial,sans-serif; }
+.folio-card figcaption small { color: var(--wine); font: 400 7pt/1 "IBM Plex Mono",monospace; }
+.folio-loose-clip { position: absolute; bottom: 0; right: 0; width: 8mm; height: 9mm; transform: rotate(18deg); background: linear-gradient(90deg,#19171a,#666067 30%,#171417 70%); border-radius: .7mm; box-shadow: 1mm 1mm 2mm #31102340; }
+.folio-loose-clip::before { content: ""; position: absolute; right: 85%; top: 18%; width: 10mm; height: 6mm; border: .4mm solid #9e959a; border-radius: 60% 10% 10% 60%; }
+.folio-reference { position: absolute; top: 208mm; left: 14mm; right: 14mm; display: grid; grid-template-columns: 93mm 1fr; gap: 7mm; align-items: center; }
+.folio-reference-label { display: block; font: 400 7.5pt/1 "IBM Plex Mono",monospace; letter-spacing: .12em; color: var(--wine); margin-bottom: 2mm; }
+.folio-reference img { width: 93mm; height: 49mm; object-fit: contain; background: #f5e4eb; border: 1mm solid #fff9fb; }
+.folio-reference-note strong { font: 900 20pt/.95 Inter,Arial,sans-serif; letter-spacing: -.06em; }
+.folio-reference-note p { margin-top: 3mm; color: var(--wine); font: 400 10pt/1.45 Figtree,Arial,sans-serif; }
+/* A contrasting closing spread. */
+.folio-end { background: radial-gradient(ellipse at 50% 54%,#8d3459,transparent 65%),#311023; color: #fff4f8; }
+.folio-end .folio-mark,.folio-end .folio-foot { color: #f0c8da; border-color: #ab6a88; }
+.folio-end-title { position: absolute; top: 45mm; left: 13mm; right: 12mm; display: grid; font: 900 71pt/.83 Inter,Arial,sans-serif; letter-spacing: -.075em; }
+.folio-end-title span { color: transparent; -webkit-text-stroke: .4mm #ebadc8; }
+.folio-end-title b { font-weight: 900; }
+.folio-end-book { position: absolute; width: 78mm; height: 103mm; left: 66mm; top: 117mm; transform: rotate(-8deg); padding: 24mm 8mm 5mm 12mm; border-radius: 1mm 3mm 3mm 1mm; background: linear-gradient(174deg,#d08ca9,#9d3a66 30%,#762447 65%,#c27c9b); box-shadow: 2mm 2mm 0 #f6dce8,4mm 3mm 0 #e7bfd1,4mm 8mm 13mm #1706139c; color: #fff4f8; }
+.folio-end-book::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 5mm; background: linear-gradient(90deg,#eec2d6,#b9678b,#f7dce8,#c77c9c); }
+.folio-end-book i { position: absolute; top: -1mm; left: 10mm; width: 4mm; height: 15mm; border-radius: 9mm; border: .6mm solid #ebdbe3; box-shadow: .5mm .4mm .5mm #3110236a; }
+.folio-end-book span,.folio-end-book small { display: block; font: 400 7pt/1.2 "IBM Plex Mono",monospace; letter-spacing: .1em; }
+.folio-end-book strong { display: block; font: 900 32pt/.82 Inter,Arial,sans-serif; letter-spacing: -.075em; margin: 5mm 0; }
+.folio-end-book b { position: absolute; bottom: 5mm; right: 7mm; font: italic 900 20pt/1 Figtree,Arial,sans-serif; }
+.folio-end-details { position: absolute; left: 14mm; bottom: 29mm; display: grid; gap: 2mm; }
+.folio-end-details strong { font: 900 17pt/1 Inter,Arial,sans-serif; letter-spacing: -.03em; }
+.folio-end-details span { font: 400 9pt/1.2 Figtree,Arial,sans-serif; color: #f0c8da; }
+@media screen and (max-width: 850px) { .folio-pages { padding: 12px; align-items: center; } .folio-page { zoom: .8; } }
+@media screen and (max-width: 660px) { .folio-page { zoom: .55; } .folio-controls { padding: 8px 12px; font-size: 11px; } .folio-controls span { display: none; } }
+@media screen and (max-width: 460px) { .folio-page { zoom: .42; } .folio-pages { gap: 12px; } }
+@page { size: A4 portrait; margin: 0; }
+@media print {
+  html,body { margin: 0 !important; padding: 0 !important; background: #fff !important; }
+  .folio-print,.folio-pages { display: block; min-height: 0; margin: 0; padding: 0; background: none; overflow: visible; }
+  .folio-controls, nextjs-portal { display: none !important; }
+  .folio-page { width: 210mm; height: 297mm; margin: 0; padding: 13mm 14mm; box-shadow: none; zoom: 1; break-inside: avoid; break-after: page; page-break-after: always; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .folio-page:last-child { break-after: auto; page-break-after: auto; }
+}
