@@ -1,6 +1,6 @@
 // The web portfolio, photo viewer and print edition share this one data source.
 // All editable content lives in app/content.json (edit it at /admin while `npm run dev` runs).
-// The first FEATURED photos go in the notebook and print edition; the bento modal shows all.
+// The first FEATURED photos go in the notebook and print edition; the photo viewer shows all.
 import content from "./content.json";
 
 export const portfolio = content.portfolio;
@@ -23,6 +23,8 @@ export const albums = content.sections.map((section) => {
   const gallery = real
     ? images.map((item, j) => ({
         src: item.src,
+        width: item.width,
+        height: item.height,
         caption: item.caption || `${name} - Photo ${j + 1}`,
         position: item.position || "center",
         scale: item.scale ?? 1,

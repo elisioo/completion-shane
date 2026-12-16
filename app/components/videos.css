@@ -1,0 +1,31 @@
+.video-section {
+  padding: clamp(3rem, 8vw, 7rem) clamp(1rem, 6vw, 6rem);
+  background: #f9eaf0;
+  color: #411e31;
+}
+.video-library {
+  max-width: 72rem;
+  margin: auto;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  display: grid;
+  gap: 1.5rem;
+  border: 1px solid #e6cbd7;
+  border-radius: 1.75rem;
+  background: #fffafc;
+  box-shadow: 0 12px 40px #57223c0d;
+}
+.video-heading h2 {
+  margin: .35rem 0 .75rem;
+  font: italic bold clamp(2.4rem, 5vw, 4.5rem)/1 Georgia, serif;
+  letter-spacing: -.055em;
+}
+.video-screen {
+  border-radius: 1rem;
+  overflow: hidden;
+  background: #251820;
+  align-self: start;
+}
+.video-screen video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; }
+@media (max-width: 640px) {
+  .video-screen video { max-height: 64svh; }
+}

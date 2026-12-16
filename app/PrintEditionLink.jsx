@@ -25,11 +25,11 @@ export default function PrintEditionLink() {
             <p>{albums.length} procedure files, collected in one printable folio.</p>
           </div>
           <div className="print-edition-actions">
-            <a className="print-edition-download" href={portfolio.pdf} download="Nicole-Shane-Jumawid-Hematology-Folio.pdf">Download PDF <span aria-hidden="true">↓</span></a>
-            <a className="print-edition-preview" href="/print">Preview print edition <span aria-hidden="true">↗</span></a>
+            <a className="print-edition-download" href={portfolio.pdf} download>Download PDF <span aria-hidden="true">↓</span></a>
+            <a className="print-edition-preview" href={portfolio.pdf} target="_blank" rel="noreferrer">Preview PDF <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <div className="print-edition-end">A4 / {String(albums.length + 3).padStart(2, "0")} pages / PDF</div>
+        <div className="print-edition-end">59 pages / PDF</div>
       </div>
     </section>
   );

@@ -57,21 +57,21 @@ export default function FolderFloat({
       <div className="folder-float__folder">
         <span className="folder-float__back" aria-hidden="true" />
         <div className="folder-float__reveal" aria-hidden={!open}>
-          <img className="folder-float__portrait" src="/img/prof.png" alt="Professor" draggable={false} />
+          <img className="folder-float__portrait" src="/img/prof.png" alt={label} draggable={false} />
           <span className="folder-float__smoke" aria-hidden="true">
             <i /><i /><i />
           </span>
         </div>
         <span className="folder-float__front" aria-hidden="true">
           <span className="folder-float__label">{label}</span>
-          <span className="folder-float__sub">{sub}</span>
+          <span className="folder-float__sub">{open && !hover ? "Close folder" : sub}</span>
         </span>
         <button
           ref={triggerRef}
           type="button"
           className="folder-float__trigger"
           aria-expanded={open}
-          aria-label={`${label}, ${sub}`}
+          aria-label={`${open ? "Close" : "Open"} folder for ${label}`}
           onClick={() => set(!open)}
         />
       </div>

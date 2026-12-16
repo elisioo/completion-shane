@@ -46,7 +46,7 @@ export async function PUT(request) {
       icon: s.icon || "droplet",
       span: Number(s.span),
       description: s.description || "",
-      photos: s.photos.map((p) => ({ src: p.src, caption: p.caption || "" })),
+      photos: s.photos.map((p) => ({ src: p.src, width: p.width, height: p.height, caption: p.caption || "" })),
     })),
   };
   // Write to a temp file first so a crash never leaves half a JSON file.

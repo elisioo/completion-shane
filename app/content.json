@@ -2,256 +2,903 @@
   "portfolio": {
     "brand": "SUN SHANE",
     "student": "Nicole Shane Jumawid",
-    "submittedTo": "John Amair Baguamama, RMT",
+    "submittedTo": "John Amair Baguamama, RMT, ASCPI",
     "subject": "Hematology",
     "portrait": "/hero-portrait.png",
-    "pdf": "/pdf/hematology-folio.pdf"
+    "pdf": "/pdf/completion-portfolio.pdf"
   },
   "galleryTitle": "All photos",
   "sections": [
     {
       "name": "Venipuncture",
-      "cover": "/cover0.webp",
+      "cover": "/photos/portfolio/venipuncture/01.webp",
       "icon": "syringe",
       "span": 2,
       "description": "Routine venous blood collection with syringe and needle.",
       "photos": [
         {
-          "src": "/photos/venipuncture/01.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/01.webp",
+          "caption": "",
+          "width": 832,
+          "height": 624
         },
         {
-          "src": "/photos/venipuncture/02.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/02.webp",
+          "caption": "",
+          "width": 832,
+          "height": 624
         },
         {
-          "src": "/photos/venipuncture/03.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/03.webp",
+          "caption": "",
+          "width": 576,
+          "height": 324
         },
         {
-          "src": "/photos/venipuncture/04.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/04.webp",
+          "caption": "",
+          "width": 576,
+          "height": 324
         },
         {
-          "src": "/photos/venipuncture/05.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/05.webp",
+          "caption": "",
+          "width": 832,
+          "height": 624
         },
         {
-          "src": "/photos/venipuncture/06.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/06.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/07.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/07.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/08.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/08.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/09.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/09.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/10.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/10.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/11.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/11.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/12.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/12.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/13.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/13.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/14.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/14.webp",
+          "caption": "",
+          "width": 750,
+          "height": 1000
         },
         {
-          "src": "/photos/venipuncture/15.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/15.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/16.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/16.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/17.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/17.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/18.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/18.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/19.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/19.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/20.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/20.webp",
+          "caption": "",
+          "width": 750,
+          "height": 1000
         },
         {
-          "src": "/photos/venipuncture/21.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/21.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/22.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/22.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/23.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/23.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/24.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/24.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/venipuncture/25.webp",
-          "caption": ""
+          "src": "/photos/portfolio/venipuncture/25.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/26.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/27.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/28.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/29.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/30.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/31.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/32.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/33.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/34.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/35.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/36.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/37.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/38.webp",
+          "caption": "",
+          "width": 576,
+          "height": 324
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/39.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/40.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/41.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/42.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/43.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/44.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/45.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/46.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/47.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/48.webp",
+          "caption": "",
+          "width": 576,
+          "height": 324
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/49.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/50.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/51.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/52.webp",
+          "caption": "",
+          "width": 576,
+          "height": 324
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/53.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/54.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/55.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/56.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/57.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/58.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/59.webp",
+          "caption": "",
+          "width": 312,
+          "height": 555
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/60.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/61.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/62.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/63.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/64.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/65.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/66.webp",
+          "caption": "",
+          "width": 520,
+          "height": 924
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/67.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/68.webp",
+          "caption": "",
+          "width": 346,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/69.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/70.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/71.webp",
+          "caption": "",
+          "width": 346,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/72.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/73.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/74.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/75.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/venipuncture/76.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
         }
       ]
     },
     {
-      "name": "Butterfly",
-      "cover": "/cover1.webp",
-      "icon": "droplets",
-      "span": 1,
-      "description": "Winged infusion set draws for small or fragile veins.",
-      "photos": [
-        {
-          "src": "/photos/butterfly/01.webp",
-          "caption": ""
-        },
-        {
-          "src": "/photos/butterfly/02.webp",
-          "caption": ""
-        },
-        {
-          "src": "/photos/butterfly/03.webp",
-          "caption": ""
-        },
-        {
-          "src": "/photos/butterfly/04.webp",
-          "caption": ""
-        }
-      ]
-    },
-    {
-      "name": "Capillary",
-      "cover": "/cover2.webp",
+      "name": "Microcontainer & Capillet",
+      "cover": "/photos/portfolio/microcontainer/01.webp",
       "icon": "droplet",
       "span": 1,
       "description": "Finger-prick collection and point-of-care testing.",
       "photos": [
         {
-          "src": "/photos/capillary/01.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/01.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/capillary/02.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/02.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/capillary/03.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/03.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/capillary/04.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/04.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/capillary/05.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/05.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
         },
         {
-          "src": "/photos/capillary/06.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/06.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
         },
         {
-          "src": "/photos/capillary/07.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/07.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
         },
         {
-          "src": "/photos/capillary/08.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/08.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
         },
         {
-          "src": "/photos/capillary/09.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/09.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
         },
         {
-          "src": "/photos/capillary/10.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/10.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
         },
         {
-          "src": "/photos/capillary/11.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/11.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
         },
         {
-          "src": "/photos/capillary/12.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/12.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
         },
         {
-          "src": "/photos/capillary/13.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/13.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
         },
         {
-          "src": "/photos/capillary/14.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/14.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
         },
         {
-          "src": "/photos/capillary/15.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/15.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
         },
         {
-          "src": "/photos/capillary/16.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/16.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
         },
         {
-          "src": "/photos/capillary/17.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/17.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
         },
         {
-          "src": "/photos/capillary/18.webp",
-          "caption": ""
+          "src": "/photos/portfolio/microcontainer/18.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/microcontainer/19.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/microcontainer/20.webp",
+          "caption": "",
+          "width": 461,
+          "height": 615
+        },
+        {
+          "src": "/photos/portfolio/microcontainer/21.webp",
+          "caption": "",
+          "width": 832,
+          "height": 624
+        }
+      ]
+    },
+    {
+      "name": "Butterfly",
+      "cover": "/photos/portfolio/butterfly/01.webp",
+      "icon": "droplets",
+      "span": 1,
+      "description": "Winged infusion set draws for small or fragile veins.",
+      "photos": [
+        {
+          "src": "/photos/portfolio/butterfly/01.webp",
+          "caption": "",
+          "width": 576,
+          "height": 324
+        },
+        {
+          "src": "/photos/portfolio/butterfly/02.webp",
+          "caption": "",
+          "width": 768,
+          "height": 432
+        },
+        {
+          "src": "/photos/portfolio/butterfly/03.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/butterfly/04.webp",
+          "caption": "",
+          "width": 624,
+          "height": 468
+        },
+        {
+          "src": "/photos/portfolio/butterfly/05.webp",
+          "caption": "",
+          "width": 624,
+          "height": 468
+        },
+        {
+          "src": "/photos/portfolio/butterfly/06.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/butterfly/07.webp",
+          "caption": "",
+          "width": 615,
+          "height": 461
+        },
+        {
+          "src": "/photos/portfolio/butterfly/08.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/butterfly/09.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/butterfly/10.webp",
+          "caption": "",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "src": "/photos/portfolio/butterfly/11.webp",
+          "caption": "",
+          "width": 480,
+          "height": 360
+        },
+        {
+          "src": "/photos/portfolio/butterfly/12.webp",
+          "caption": "",
+          "width": 832,
+          "height": 624
+        },
+        {
+          "src": "/photos/portfolio/butterfly/13.webp",
+          "caption": "",
+          "width": 576,
+          "height": 324
         }
       ]
     },
     {
       "name": "ETS",
-      "cover": "/cover3.webp",
+      "cover": "/photos/portfolio/ets/01.webp",
       "icon": "test-tubes",
       "span": 2,
       "description": "Evacuated tube system draws into color-coded tubes.",
       "photos": [
         {
-          "src": "/photos/ets/01.webp",
-          "caption": ""
+          "src": "/photos/portfolio/ets/01.webp",
+          "caption": "",
+          "width": 720,
+          "height": 406
         },
         {
-          "src": "/photos/ets/02.webp",
-          "caption": ""
+          "src": "/photos/portfolio/ets/02.webp",
+          "caption": "",
+          "width": 720,
+          "height": 404
         },
         {
-          "src": "/photos/ets/03.webp",
-          "caption": ""
+          "src": "/photos/portfolio/ets/03.webp",
+          "caption": "",
+          "width": 720,
+          "height": 404
+        },
+        {
+          "src": "/photos/portfolio/ets/04.webp",
+          "caption": "",
+          "width": 720,
+          "height": 414
+        },
+        {
+          "src": "/photos/portfolio/ets/05.webp",
+          "caption": "",
+          "width": 720,
+          "height": 406
+        },
+        {
+          "src": "/photos/portfolio/ets/06.webp",
+          "caption": "",
+          "width": 615,
+          "height": 820
+        },
+        {
+          "src": "/photos/portfolio/ets/07.webp",
+          "caption": "",
+          "width": 288,
+          "height": 511
+        },
+        {
+          "src": "/photos/portfolio/ets/08.webp",
+          "caption": "",
+          "width": 360,
+          "height": 638
+        },
+        {
+          "src": "/photos/portfolio/ets/09.webp",
+          "caption": "",
+          "width": 288,
+          "height": 503
+        },
+        {
+          "src": "/photos/portfolio/ets/10.webp",
+          "caption": "",
+          "width": 468,
+          "height": 624
+        },
+        {
+          "src": "/photos/portfolio/ets/11.webp",
+          "caption": "",
+          "width": 624,
+          "height": 468
+        },
+        {
+          "src": "/photos/portfolio/ets/12.webp",
+          "caption": "",
+          "width": 624,
+          "height": 468
+        },
+        {
+          "src": "/photos/portfolio/ets/13.webp",
+          "caption": "",
+          "width": 624,
+          "height": 468
+        },
+        {
+          "src": "/photos/portfolio/ets/14.webp",
+          "caption": "",
+          "width": 480,
+          "height": 270
+        },
+        {
+          "src": "/photos/portfolio/ets/15.webp",
+          "caption": "",
+          "width": 480,
+          "height": 270
+        },
+        {
+          "src": "/photos/portfolio/ets/16.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/ets/17.webp",
+          "caption": "",
+          "width": 718,
+          "height": 403
+        },
+        {
+          "src": "/photos/portfolio/ets/18.webp",
+          "caption": "",
+          "width": 718,
+          "height": 403
+        },
+        {
+          "src": "/photos/portfolio/ets/19.webp",
+          "caption": "",
+          "width": 718,
+          "height": 403
+        },
+        {
+          "src": "/photos/portfolio/ets/20.webp",
+          "caption": "",
+          "width": 718,
+          "height": 403
+        },
+        {
+          "src": "/photos/portfolio/ets/21.webp",
+          "caption": "",
+          "width": 718,
+          "height": 403
+        },
+        {
+          "src": "/photos/portfolio/ets/22.webp",
+          "caption": "",
+          "width": 750,
+          "height": 1000
+        },
+        {
+          "src": "/photos/portfolio/ets/23.webp",
+          "caption": "",
+          "width": 750,
+          "height": 1000
+        },
+        {
+          "src": "/photos/portfolio/ets/24.webp",
+          "caption": "",
+          "width": 720,
+          "height": 402
+        },
+        {
+          "src": "/photos/portfolio/ets/25.webp",
+          "caption": "",
+          "width": 720,
+          "height": 402
+        },
+        {
+          "src": "/photos/portfolio/ets/26.webp",
+          "caption": "",
+          "width": 720,
+          "height": 402
+        },
+        {
+          "src": "/photos/portfolio/ets/27.webp",
+          "caption": "",
+          "width": 720,
+          "height": 402
         }
       ]
     },
     {
       "name": "Blood Smear",
-      "cover": "/cover4.webp",
+      "cover": "/photos/portfolio/blood-smear/01.webp",
       "icon": "microscope",
       "span": 3,
       "description": "Peripheral blood smear preparation and staining.",
-      "photos": []
+      "photos": [
+        {
+          "src": "/photos/portfolio/blood-smear/01.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/blood-smear/02.webp",
+          "caption": "",
+          "width": 624,
+          "height": 832
+        },
+        {
+          "src": "/photos/portfolio/blood-smear/03.webp",
+          "caption": "",
+          "width": 480,
+          "height": 345
+        },
+        {
+          "src": "/photos/portfolio/blood-smear/04.webp",
+          "caption": "",
+          "width": 521,
+          "height": 400
+        }
+      ]
     }
   ]
 }
