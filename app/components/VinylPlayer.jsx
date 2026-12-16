@@ -12,19 +12,33 @@ export default function VinylPlayer() {
   useEffect(() => {
     const audio = audioRef.current;
     const controller = new AbortController();
+    const gestures = new AbortController();
+    const stopRetries = () => gestures.abort();
+    const tryPlayback = () => {
+      audio.play().catch((error) => {
+        if (error.name !== "NotAllowedError") stopRetries();
+      });
+    };
+    const retryOnInteraction = (event) => {
+      if (buttonRef.current?.contains(event.target) || event.target.closest?.("#videos")) return;
+      if (audio.paused) tryPlayback();
+    };
+    for (const type of ["click", "touchend", "keydown"]) {
+      document.addEventListener(type, retryOnInteraction, { capture: true, signal: gestures.signal });
+    }
+    audio.addEventListener("play", stopRetries, { signal: controller.signal });
     document.addEventListener("play", (event) => {
-      if (event.target instanceof HTMLVideoElement) audio.pause();
+      if (event.target instanceof HTMLVideoElement) {
+        stopRetries();
+        audio.pause();
+      }
     }, { capture: true, signal: controller.signal });
     audio.volume = 0.6;
-    audio.play().catch((error) => {
-      if (error.name !== "NotAllowedError" || controller.signal.aborted) return;
-      document.addEventListener("click", (event) => {
-        if (!buttonRef.current?.contains(event.target) && !event.target.closest?.("#videos") && audio.paused) {
-          audio.play().catch(() => {});
-        }
-      }, { capture: true, once: true, signal: controller.signal });
-    });
-    return () => controller.abort();
+    tryPlayback();
+    return () => {
+      stopRetries();
+      controller.abort();
+    };
   }, []);
 
   const label = playing ? "Pause music" : "Play music";

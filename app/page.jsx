@@ -210,6 +210,9 @@ export default function Portfolio() {
         <div className="hero-frame">
           <div className="hero-art">
             <nav className="hero-nav" aria-label="Primary navigation">
+              <a href={portfolio.pdf} data-text="PREVIEW" aria-label="Preview PDF">
+                <span>Preview</span>
+              </a>
               <a href="#all-photos" data-text="ALL PHOTOS">
                 <span>All photos</span>
               </a>
