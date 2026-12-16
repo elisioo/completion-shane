@@ -1,0 +1,257 @@
+{
+  "portfolio": {
+    "brand": "SUN SHANE",
+    "student": "Nicole Shane Jumawid",
+    "submittedTo": "John Amair Baguamama, RMT",
+    "subject": "Hematology",
+    "portrait": "/hero-portrait.png",
+    "pdf": "/pdf/hematology-folio.pdf"
+  },
+  "galleryTitle": "All photos",
+  "sections": [
+    {
+      "name": "Venipuncture",
+      "cover": "/cover0.webp",
+      "icon": "syringe",
+      "span": 2,
+      "description": "Routine venous blood collection with syringe and needle.",
+      "photos": [
+        {
+          "src": "/photos/venipuncture/01.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/02.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/03.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/04.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/05.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/06.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/07.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/08.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/09.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/10.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/11.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/12.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/13.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/14.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/15.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/16.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/17.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/18.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/19.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/20.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/21.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/22.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/23.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/24.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/venipuncture/25.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "name": "Butterfly",
+      "cover": "/cover1.webp",
+      "icon": "droplets",
+      "span": 1,
+      "description": "Winged infusion set draws for small or fragile veins.",
+      "photos": [
+        {
+          "src": "/photos/butterfly/01.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/butterfly/02.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/butterfly/03.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/butterfly/04.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "name": "Capillary",
+      "cover": "/cover2.webp",
+      "icon": "droplet",
+      "span": 1,
+      "description": "Finger-prick collection and point-of-care testing.",
+      "photos": [
+        {
+          "src": "/photos/capillary/01.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/02.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/03.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/04.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/05.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/06.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/07.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/08.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/09.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/10.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/11.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/12.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/13.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/14.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/15.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/16.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/17.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/capillary/18.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "name": "ETS",
+      "cover": "/cover3.webp",
+      "icon": "test-tubes",
+      "span": 2,
+      "description": "Evacuated tube system draws into color-coded tubes.",
+      "photos": [
+        {
+          "src": "/photos/ets/01.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/ets/02.webp",
+          "caption": ""
+        },
+        {
+          "src": "/photos/ets/03.webp",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "name": "Blood Smear",
+      "cover": "/cover4.webp",
+      "icon": "microscope",
+      "span": 3,
+      "description": "Peripheral blood smear preparation and staining.",
+      "photos": []
+    }
+  ]
+}

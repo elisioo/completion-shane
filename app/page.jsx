@@ -6,11 +6,19 @@ import CellTrail from "./CellTrail";
 import FolderFloat from "./FolderFloat";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-import { albums, portfolio } from "./portfolioData";
+import { albums, portfolio, galleryTitle } from "./portfolioData";
+import { BentoCard, BentoGrid, Marquee } from "./components/BentoGrid";
+import PhotoDialog from "./components/PhotoDialog";
+import BlurFade from "./components/BlurFade";
+import { Droplet, Droplets, FlaskConical, Microscope, Pipette, Syringe, TestTube, TestTubes } from "lucide-react";
+
+const icons = { syringe: Syringe, droplet: Droplet, droplets: Droplets, "test-tube": TestTube, "test-tubes": TestTubes, microscope: Microscope, pipette: Pipette, flask: FlaskConical };
 import PrintEditionLink from "./PrintEditionLink";
 
-// Two passes give five covers enough length to wrap around the axis.
-const ribbon = [...albums, ...albums];
+// Two passes give each procedure room for a second image on the ribbon.
+const ribbon = [0, 1].flatMap((index) =>
+  albums.map(({ gallery, src }) => gallery[index]?.src ?? gallery[0]?.src ?? src),
+);
 const HELIX = { perTurn: 7, slices: 4, pitch: 1.34, tiltZ: -17, tiltX: -9 };
 const px = (value) => value + "px";
 
@@ -34,6 +42,7 @@ function prepareRibbon(hero) {
     L.persp = U * 1.05;
     view.style.perspective = px(L.persp);
     const sw = 2 * L.R * Math.sin(L.dTheta / S / 2);
+    screw.style.setProperty("--helix-panel-width", px(sw * S));
     const dy = (L.pitch * (L.dTheta / S)) / (Math.PI * 2);
     const skew = (Math.atan2(dy, sw) * 180) / Math.PI;
     // two faces per slice, both readable: the back one is turned round and
@@ -48,9 +57,10 @@ function prepareRibbon(hero) {
       // 1px of overlap each side hides the anti-aliasing hairline at every seam
       el.style.width = px(sw + 2);
       el.style.height = px(L.ch);
-      el.style.backgroundSize = px(sw * S) + " " + px(L.ch);
-      el.style.backgroundPosition =
-        px(1 - (back ? S - 1 - j : j) * sw) + " 0px";
+      el.style.setProperty(
+        "--helix-panel-offset",
+        px(1 - (back ? S - 1 - j : j) * sw),
+      );
       el.style.transform =
         "rotateY(" +
         ((a * 180) / Math.PI).toFixed(3) +
@@ -94,46 +104,20 @@ function prepareRibbon(hero) {
   return { progress, draw, refresh };
 }
 
-const photoGroups = albums.map(({ name, photos }) => ({
+const photoGroups = albums.map(({ name, gallery }) => ({
   name,
-  photos: photos.map((photo) => ({ ...photo, name })),
+  photos: gallery.map((photo) => ({ ...photo, name })),
 }));
-const allPhotos = photoGroups.flatMap(({ photos }) => photos);
-const galleryFilters = [{ name: "All", photos: allPhotos }, ...photoGroups];
 const curve =
   "M374 209 C345 254 214 224 196 291 S154 444 204 514 C241 600 416 522 475 602 S522 728 449 779 C384 844 269 786 222 846 S135 990 211 1056 C247 1120 410 1086 473 1162 S526 1275 450 1330 C382 1397 276 1346 225 1404 S167 1560 212 1607";
-function Photo({ photo, loading, cropToFrame = false }) {
-  const scale = cropToFrame ? 1 : photo.scale;
-  return (
-    <img
-      src={photo.src}
-      alt={photo.caption}
-      loading={loading}
-      style={{
-        objectPosition: photo.position,
-        objectFit: cropToFrame || scale !== 1 ? "cover" : "contain",
-        transformOrigin: photo.position,
-        transform: "scale(" + scale + ")",
-      }}
-    />
-  );
-}
 export default function Portfolio() {
-  const main = useRef(null),
-    viewer = useRef(null),
-    galleryGrid = useRef(null);
-  const [activeFilter, setActiveFilter] = useState(galleryFilters[0]);
-  const [selection, select] = useState({ photos: allPhotos, index: 0 });
-  const photo = selection.photos[selection.index];
-  function open(photos, index) {
-    select({ photos, index });
-    viewer.current.showModal();
-  }
-  function move(step) {
-    select((s) => ({
-      ...s,
-      index: (s.index + step + s.photos.length) % s.photos.length,
-    }));
+  const main = useRef(null);
+  const [viewerOpen, setViewerOpen] = useState(false);
+  const [selection, select] = useState({ group: 0, index: 0 });
+  const group = photoGroups[selection.group];
+  function open(groupIndex, index = 0) {
+    select({ group: groupIndex, index });
+    setViewerOpen(true);
   }
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
@@ -286,25 +270,6 @@ export default function Portfolio() {
       release?.();
     };
   }, []);
-  useEffect(() => {
-    const galleryMotion = gsap.matchMedia();
-    galleryMotion.add("(prefers-reduced-motion: no-preference)", () => {
-      for (const card of galleryGrid.current.children) {
-        gsap.fromTo(card, { "--gallery-progress": 0 }, {
-          "--gallery-progress": 1,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: card,
-            start: "top 98%",
-            end: "top 65%",
-            scrub: true,
-          },
-        });
-      }
-    });
-    ScrollTrigger.refresh();
-    return () => galleryMotion.revert();
-  }, [activeFilter]);
   return (
     <main ref={main} id="top" tabIndex={-1}>
       <div className="scroll-progress" aria-hidden="true" />
@@ -316,17 +281,14 @@ export default function Portfolio() {
               <a href="#top" data-text="HOME">
                 <span>Home</span>
               </a>
-              <a href="#hematology" data-text="HEMATOLOGY">
-                <span>Hematology</span>
-              </a>
-              <a href="#top" className="current" data-text="SUN SHANE">
-                <span>SUN SHANE</span>
+              <a href="#top" className="current" data-text="HEMATOLOGY">
+                <span>HEMATOLOGY</span>
               </a>
               <a href="#procedures" data-text="COMPLETION PHOTOS">
                 <span>COMPLETION PHOTOS</span>
               </a>
             </nav>
-            <p className="hero-portfolio-kicker">HEMATOLOGY / COMPLETION PORTFOLIO</p>
+            <p className="hero-portfolio-kicker">COMPLETION PORTFOLIO</p>
             <h1 className="hero-name">
               <span>
                 Nicole Sha<span className="hero-name-ending">ne</span>
@@ -382,7 +344,7 @@ export default function Portfolio() {
             }}
           >
             <div style={{ transformStyle: "preserve-3d" }}>
-              {ribbon.flatMap((album, i) =>
+              {ribbon.flatMap((src, i) =>
                 Array.from({ length: HELIX.slices * 2 }, (_, j) => (
                   <div
                     key={i + "-" + j}
@@ -392,10 +354,19 @@ export default function Portfolio() {
                       left: 0,
                       transformOrigin: "0 0",
                       backfaceVisibility: "hidden",
-                      backgroundRepeat: "no-repeat",
-                      backgroundImage: "url(" + JSON.stringify(album.src) + ")",
+                      overflow: "hidden",
                     }}
-                  />
+                  >
+                    <div
+                      style={{
+                        position: "absolute",
+                        insetBlock: 0,
+                        left: "var(--helix-panel-offset)",
+                        width: "var(--helix-panel-width)",
+                        background: `center / cover no-repeat url(${JSON.stringify(src)})`,
+                      }}
+                    />
+                  </div>
                 )),
               )}
             </div>
@@ -421,12 +392,12 @@ export default function Portfolio() {
                 <ProcedureNotebook
                   title={"File " + String(i + 1).padStart(2, "0")}
                   subtitle={album.name}
-                  line={album.sourceCount === 1 ? "3 reference views" : `${album.photos.length} photo views`}
+                  line={album.sourceCount === 1 ? "3 reference views" : `${album.gallery.length} photos`}
                   sheets={album.photos.map((p, j) => ({
                     image: p.src, title: p.caption, alt: album.name + " · " + p.caption,
                     code: String(j + 1).padStart(2, "0"), position: p.position, scale: p.scale,
                   }))}
-                  onPhoto={(j) => open(photoGroups[i].photos, j)}
+                  onPhoto={(j) => open(i, j)}
                 />
               </section>
             ))}
@@ -435,62 +406,48 @@ export default function Portfolio() {
       </div>
       <section className="photo-gallery" id="all-photos" aria-labelledby="gallery-title">
         <div className="photo-gallery-inner">
-          <h2 id="gallery-title">All photos</h2>
-          <div className="gallery-filters" role="group" aria-label="Filter photos by procedure">
-            {galleryFilters.map((filter) => (
-              <button type="button" key={filter.name}
-                aria-pressed={activeFilter === filter}
-                aria-controls="gallery-photos"
-                onClick={() => setActiveFilter(filter)}>
-                {filter.name}
-              </button>
-            ))}
-          </div>
-          <ul className="photo-gallery-grid" id="gallery-photos" ref={galleryGrid}>
-            {activeFilter.photos.map((photo, index) => (
-              <li className="gallery-card" key={`${photo.name}-${index}`}>
-                <button type="button" className="gallery-card-button"
-                  aria-label={`View ${photo.name}: ${photo.caption}`}
-                  onClick={() => open(activeFilter.photos, index)}>
-                  <span className="gallery-card-image">
-                    <Photo photo={photo} loading="lazy" cropToFrame={index % 3 === 0} />
-                  </span>
-                </button>
-              </li>
-            ))}
-          </ul>
+          <h2 id="gallery-title">{galleryTitle}</h2>
+          <BentoGrid>
+              {albums.map((album, i) => (
+                <BlurFade key={album.name} inView delay={0.25 + i * 0.05} className={`bento-span-${album.span}`}>
+                <BentoCard
+                  name={album.name}
+                  description={album.description}
+                  Icon={icons[album.icon] || Droplet}
+                  span={album.span}
+                  cta={album.hasPhotos ? `View ${album.gallery.length} photos` : "View reference"}
+                  onClick={() => open(i)}
+                  background={
+                    album.hasPhotos ? (
+                      <Marquee pauseOnHover className="bento-marquee" style={{ "--duration": 18 + album.gallery.length + "s" }}>
+                        {album.gallery.slice(0, 10).map((p, j) => (
+                          <figure key={j} className="bento-photo" onClick={() => open(i, j)}>
+                            <img src={p.src} alt="" loading="lazy" />
+                          </figure>
+                        ))}
+                      </Marquee>
+                    ) : (
+                      <img className="bento-cover" src={album.src} alt="" loading="lazy" />
+                    )
+                  }
+                />
+                </BlurFade>
+              ))}
+            </BentoGrid>
         </div>
       </section>
       <PrintEditionLink />
       <a className="back-to-top" href="#top" aria-label="Back to top" hidden>
         <span aria-hidden="true">↑</span>
       </a>
-      <dialog
-        ref={viewer}
-        onClick={(e) => {
-          if (e.target === viewer.current) viewer.current.close();
-        }}
-        aria-labelledby="viewer-title"
-        onKeyDown={(e) => {
-          if (e.key === "ArrowLeft") move(-1);
-          if (e.key === "ArrowRight") move(1);
-        }}
-      >
-        <div className="viewerHead">
-          <h2 id="viewer-title">{photo.name}</h2>
-          <button onClick={() => viewer.current.close()}>Close ×</button>
-        </div>
-        <div className="enlarged">
-          <Photo photo={photo} />
-        </div>
-        <p aria-live="polite">
-          {photo.caption} · {selection.index + 1} / {selection.photos.length}
-        </p>
-        <div className="controls">
-          <button onClick={() => move(-1)}>← Previous</button>
-          <button onClick={() => move(1)}>Next →</button>
-        </div>
-      </dialog>
+      <PhotoDialog
+        open={viewerOpen}
+        onOpenChange={setViewerOpen}
+        title={group.name}
+        photos={group.photos}
+        index={selection.index}
+        onIndexChange={(index) => select((s) => ({ ...s, index }))}
+      />
     </main>
   );
 }

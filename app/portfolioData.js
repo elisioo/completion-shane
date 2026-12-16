@@ -1,36 +1,44 @@
 // The web portfolio, photo viewer and print edition share this one data source.
-// Add original documentation photographs as the third entry of an album.
-// A photo can be a path string or { src, caption, position, scale }.
-export const portfolio = {
-  brand: "SUN SHANE",
-  student: "Nicole Shane Jumawid",
-  submittedTo: "John Amair Baguamama, RMT",
-  subject: "Hematology",
-  portrait: "/hero-portrait.png",
-  pdf: "/pdf/hematology-folio.pdf",
-};
+// All editable content lives in app/content.json (edit it at /admin while `npm run dev` runs).
+// The first FEATURED photos go in the notebook and print edition; the bento modal shows all.
+import content from "./content.json";
 
-const entries = [
-  ["Venipuncture", "/cover0.webp"],
-  ["Butterfly", "/cover1.webp"],
-  ["Capillary", "/cover2.webp"],
-  ["ETS", "/cover3.webp"],
-  ["Blood Smear", "/cover4.webp"],
-];
+export const portfolio = content.portfolio;
+export const galleryTitle = content.galleryTitle || "All photos";
 
-export const albums = entries.map(([name, src, images]) => {
-  const photos = ["Left detail", "Right detail", "Full reference photo"].map(
-    (caption, j) => {
-      const item = images?.[j];
-      const original = typeof item === "string" ? { src: item } : item;
-      return {
-        src: original?.src || src,
-        caption: original?.src ? original.caption || `${name} - Photo ${j + 1}` : caption,
-        position: original?.src ? original.position || "center" : ["left", "right", "center"][j],
-        scale: original?.src ? original.scale ?? 1 : j === 2 ? 1 : 1.65,
-      };
-    },
-  );
+const FEATURED = 6;
+
+function placeholderViews(src) {
+  return ["Left detail", "Right detail", "Full reference photo"].map((caption, j) => ({
+    src,
+    caption,
+    position: ["left", "right", "center"][j],
+    scale: j === 2 ? 1 : 1.65,
+  }));
+}
+
+export const albums = content.sections.map((section) => {
+  const { name, cover: src, photos: images = [] } = section;
+  const real = images.length > 0;
+  const gallery = real
+    ? images.map((item, j) => ({
+        src: item.src,
+        caption: item.caption || `${name} - Photo ${j + 1}`,
+        position: item.position || "center",
+        scale: item.scale ?? 1,
+      }))
+    : placeholderViews(src);
+  const photos = gallery.slice(0, FEATURED);
   const sourceCount = new Set(photos.map((p) => p.src)).size;
-  return { name, src, photos, sourceCount };
+  return {
+    name,
+    src,
+    description: section.description || "",
+    icon: section.icon || "droplet",
+    span: section.span || 1,
+    hasPhotos: real,
+    photos,
+    gallery,
+    sourceCount,
+  };
 });
