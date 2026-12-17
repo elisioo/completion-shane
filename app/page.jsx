@@ -10,6 +10,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { albums, portfolio, galleryTitle } from "./portfolioData";
 import PhotoDialog from "./components/PhotoDialog";
 import PrintEditionLink from "./PrintEditionLink";
+import SiteFooter from "./SiteFooter";
 import VinylPlayer from "./components/VinylPlayer";
 import VideoSection from "./components/VideoSection";
 
@@ -332,6 +333,7 @@ export default function Portfolio() {
         </div>
       </section>
       <PrintEditionLink />
+      <SiteFooter />
       <VinylPlayer />
       <div className="pdf-control">
         <a ref={downloadLink} className="floating-pdf" href={portfolio.pdf} download aria-label="Download completion portfolio PDF">

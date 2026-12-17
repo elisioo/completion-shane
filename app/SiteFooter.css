@@ -1,0 +1,152 @@
+/* Editorial footer: deep burgundy, condensed serif, edge-to-edge wordmark. */
+.site-footer {
+  --sf-bg: #4d0d25;
+  --sf-ink: #f7e3ea;
+  --sf-pad: clamp(1.25rem, 3vw, 2.75rem);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  overflow: clip;
+  background: var(--sf-bg);
+  color: var(--sf-ink);
+  font-family: "Figtree", sans-serif;
+}
+
+/* Text links with an underline that slides in on hover. */
+.sf-link {
+  position: relative;
+  width: fit-content;
+  color: inherit;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: clamp(.75rem, .9vw, .875rem);
+  letter-spacing: .01em;
+  line-height: 1.25;
+}
+.sf-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -2px;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform .45s cubic-bezier(.65, 0, .35, 1);
+}
+.sf-link:hover::after,
+.sf-link:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+.site-footer a:focus-visible { outline-color: var(--sf-ink); }
+
+.sf-top {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: start;
+  gap: 1rem;
+  padding: var(--sf-pad) var(--sf-pad) 0;
+}
+.sf-nav,
+.sf-links {
+  display: flex;
+  flex-direction: column;
+  gap: .9rem;
+}
+.sf-aside {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2.4rem;
+  text-align: right;
+}
+.sf-links { align-items: flex-end; }
+.sf-meta {
+  margin: 0;
+  font-size: clamp(.625rem, .75vw, .75rem);
+  line-height: 1.45;
+  text-transform: uppercase;
+  opacity: .85;
+}
+
+.sf-mark { display: block; width: 52px; line-height: 0; }
+.sf-mark svg { width: 100%; overflow: visible; }
+.sf-mark ellipse { fill: none; stroke: currentColor; stroke-width: 1.4; }
+.sf-mark text {
+  fill: currentColor;
+  font: italic 400 19px "Instrument Serif", serif;
+  letter-spacing: -.04em;
+}
+
+.sf-hero {
+  display: grid;
+  justify-items: center;
+  gap: 1.6rem;
+  padding: clamp(1.5rem, 4svh, 3rem) var(--sf-pad) 0;
+  text-align: center;
+}
+.sf-hero h2 {
+  margin: 0;
+  font: 400 clamp(2.75rem, 6.6vw, 7rem)/.95 "Instrument Serif", serif;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+.sf-hero p {
+  max-width: 34rem;
+  margin: 0;
+  font-size: clamp(.9rem, 1.1vw, 1.05rem);
+  letter-spacing: -.01em;
+  opacity: .9;
+}
+.sf-cta { margin-top: .6rem; }
+.sf-cta::after { transform: scaleX(1); }
+.sf-cta:hover::after { animation: sf-underline .7s cubic-bezier(.65, 0, .35, 1); }
+@keyframes sf-underline {
+  0% { transform: scaleX(1); transform-origin: right; }
+  50% { transform: scaleX(0); transform-origin: right; }
+  51% { transform: scaleX(0); transform-origin: left; }
+  100% { transform: scaleX(1); transform-origin: left; }
+}
+
+.sf-bottom {
+  position: relative;
+  margin-top: auto;
+  padding-top: clamp(3rem, 12svh, 9rem);
+}
+.sf-legal {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 var(--sf-pad);
+  font-size: clamp(.6rem, .7vw, .7rem);
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.sf-word {
+  margin: -.12em 0 -.2em;
+  width: max-content;
+  font: 400 24vw/1 "Instrument Serif", serif;
+  letter-spacing: -.03em;
+  white-space: nowrap;
+  user-select: none;
+}
+/* Each letter sits in its own clipped box so it can slide up from below. */
+.sf-letter {
+  display: inline-block;
+  overflow: clip;
+  padding-top: .05em;
+  vertical-align: bottom;
+}
+.sf-letter > span { display: inline-block; will-change: transform; }
+
+@media (max-width: 720px) {
+  .sf-top { grid-template-columns: 1fr 1fr; }
+  .sf-mark { grid-row: 1; grid-column: 1 / -1; justify-self: center; margin-bottom: 1rem; }
+  .sf-aside { gap: 1.4rem; }
+  .sf-legal { flex-direction: column; gap: .4rem; }
+}
